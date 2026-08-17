@@ -1,0 +1,109 @@
+################# Create GitHub Account ###########################
+1. Open GitHub.com
+2. click on signup button.
+3. Enter email id.
+4. enter unique password.
+5. enter unique name.
+6. click on checkboxes.
+7. click Create account button.
+8. It will navigate to Verification screen.
+   -> user will receive verification code.
+   -> get code from email and enter it.
+9. re-login on UI with git credentials.
+10. Account creation is successful.
+
+################## Create GitHub Repository ##################
+
+1. Once login successfully.
+2. click on create repository button.
+3. Provide repository name e.g. TestAutomation.
+4. Provide description e.g. TestAutomation
+5. Choose Repo visibility Public.
+6. Select Readme option.
+7. Select gitignore option as AL.
+8. Ignore License keep default one.
+9. click create repository button.
+10. Repository Creation is successful.
+
+######## Install git client on local machine #############
+
+1. Download git client from given location.
+https://git-scm.com/install/windows
+
+2. Initiate the installation and complete it by clicking on continue button, keep all settings default don't change any setting.
+
+3. Search for git bash in windows search. and open git bash terminal.
+4. Run below on git terminal 
+    -> git --help
+    -> It will show all commands are available.
+
+######## clone repository on local system #############
+1. Create a folder with name Gitcode in C Drive.
+2. Open Gitcode and open git terminal by following steps.
+   -> right click inside GitCode folder.
+   -> click on Show more options.
+   -> click on Open Git Bash Here.
+   -> It will open git terminal in current directory.
+
+3. Go to GitHub server -> Open Repository we have create prior.
+4. Click on Code button (Green color).
+5. Copy https repository URL from popup.
+6. Navigate back to git terminal.
+7. Run below command to clone repo.
+   -> git clone https://github.com/mohitgargmht/TestAutomation.git
+
+8. It will clone repository locally and auto create a folder with 
+   Repository name.
+
+########## Push First File to Git Repo ###################
+1. On local system , navigate to C:\GitCode\TestAutomation Repo folder.
+2. Create a text file inside Repo folder
+   -> Right click inside repo folder -> New -> New Text Document 
+   -> Filename : FirstDemoFile.txt
+   -> Add some content to the file and save it.
+
+3. Open git terminal in TestAutomation Repo folder.
+4. run command to check git status
+   -> git status : file show in red color.
+
+5. initiate add operation.
+   -> git add Filename/path
+
+6. check status again
+   -> git status : file will show in green  color.
+
+
+
+7. initiate commit operation with below command
+    -> git commit -m "added new file"
+    -> it will show below commands to run in the terminls
+    
+  -> git config --global user.email "eeeganesh3@gmail.com"
+  -> git config --global user.name "Ganesamoorthyprabavya"
+  
+  -> enter above commands one by one 
+  -> re-initiate the commit operation.
+  -> git commit -m "added new file"
+   -> it will complete the commit operation.
+
+
+8. Initiate push operation
+   -> git push
+   -> It will launch one popup
+   -> click on open with Browser option.
+   -> Complete Authorize git ecosystem process.
+   -> file pushed successfully to the server.
+
+
+Class Work :
+
+ - Create 2 files with name  File1.txt, File2.txt
+ - Push boths file (git status, git add <fiilename>, git commit -m "msg", git push)
+ - Update File1.txt
+ - Rename File2.txt to NewFile2.txt
+ - Push again.
+
+  
+
+
+
